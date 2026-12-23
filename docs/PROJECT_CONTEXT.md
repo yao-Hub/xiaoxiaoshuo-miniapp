@@ -5,7 +5,6 @@
 - 对外品牌：西瓜啃书。
 - 历史名称：小小小说、西瓜伴读。
 - 技术栈：uni-app、Vue 3、TypeScript、Vite。
-- 本地目录：`D:\project\xiaoxiaoshuo-miniapp`。
 - GitHub：`https://github.com/yao-Hub/xiaoxiaoshuo-miniapp`。
 - 当前版本以 `package.json` 为准；提交微信平台的版本和构建号以实际发布记录为准。
 

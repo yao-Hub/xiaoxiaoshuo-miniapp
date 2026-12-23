@@ -12,7 +12,7 @@
 
 ## 项目范围
 
-- 本地目录：`D:\project\xiaoxiaoshuo-miniapp`
+- 仓库：[yao-Hub/xiaoxiaoshuo-miniapp](https://github.com/yao-Hub/xiaoxiaoshuo-miniapp)
 - 技术栈：uni-app、Vue 3、TypeScript、Vite
 - 对外品牌：西瓜啃书；内部包名和兼容标识保留 `xiaoxiaoshuo`。
 - AppID、版本和构建号以 `package.json`、manifest 与微信公众平台实际提交为准。
